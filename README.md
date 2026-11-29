@@ -20,10 +20,11 @@ A three-tier Java application (**Nginx** frontend, **Spring Boot** backend, and 
 ## Useful Commands
 ## Screenshots
 
-![GitHub Repository Created](screenshots/01-github-repo-created)
-![GitHub Code Pushed](screenshots/02-github-code-pushed)
-![Jenkins Pipeline Success](screenshots/03-jenkins-pipeline-success.png)
-![Kubernetes Pods and Services](screenshots/04-k8s-pods-and-services.png)
-![App API and DB Verified](screenshots/05-app-api-and-db-verified)
-![App Browser UI Working](screenshots/06-app-browser-ui-working.png)
-![K8s Metrics Monitoring](screenshots/07-k8s-metrics-monitoring.png)
+
+![GitHub Repository Created](screenshots/01-github-repo-created.png.png)
+![GitHub Code Pushed](screenshots/02-github-code-pushed.png.png)
+![Jenkins Pipeline Success](screenshots/03-jenkins-pipeline-success.png.png)
+![Kubernetes Pods and Services](screenshots/04-k8s-pods-and-services.png.png)
+![App API and DB Verified](screenshots/05-app-api-and-db-verified.png.png)
+![App Browser UI Working](screenshots/06-app-browser-ui-working.png.png)
+![K8s Metrics Monitoring](screenshots/07-k8s-metrics-monitoring.png.png)
